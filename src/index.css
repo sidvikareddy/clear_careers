@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap");
+
+:root {
+  --cc-font-body: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  --cc-font-display: "Sora", "Plus Jakarta Sans", "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #dbe3f0;
+  font-family: var(--cc-font-body);
+  color: #142447;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+html[data-theme="dark"] body {
+  background-color: #020617;
+  color: #dbe7ff;
+}
+
+html[data-theme="dark"] [class*="bg-white"] {
+  background-color: #0f1f46 !important;
+}
+
+html[data-theme="dark"] [class*="bg-[#f"],
+html[data-theme="dark"] [class*="bg-[#e"],
+html[data-theme="dark"] [class*="bg-[#d"],
+html[data-theme="dark"] [class*="bg-[#c"] {
+  background-color: #0f1f46 !important;
+}
+
+html[data-theme="dark"] [class*="bg-[#ff6560"] {
+  background-color: #ff6560 !important;
+}
+
+html[data-theme="dark"] [class*="bg-[#f4bc21"] {
+  background-color: #f4bc21 !important;
+}
+
+html[data-theme="dark"] [class*="bg-[#16c392"] {
+  background-color: #16c392 !important;
+}
+
+html[data-theme="dark"] [class*="border-[#d"],
+html[data-theme="dark"] [class*="border-[#e"],
+html[data-theme="dark"] [class*="border-[#c"] {
+  border-color: #2a4274 !important;
+}
+
+html[data-theme="dark"] [class*="text-[#0"],
+html[data-theme="dark"] [class*="text-[#1"],
+html[data-theme="dark"] [class*="text-[#2"],
+html[data-theme="dark"] [class*="text-[#3"],
+html[data-theme="dark"] [class*="text-[#4"],
+html[data-theme="dark"] [class*="text-[#5"],
+html[data-theme="dark"] [class*="text-[#6"] {
+  color: #dbe7ff !important;
+}
+
+html[data-theme="dark"] [class*="text-slate-"],
+html[data-theme="dark"] [class*="text-gray-"] {
+  color: #dbe7ff !important;
+}
+
+.cc-display {
+  font-family: var(--cc-font-display);
+}
+
+.cc-body {
+  font-family: var(--cc-font-body);
+}

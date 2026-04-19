@@ -1,0 +1,59 @@
+CAREER SUGGESTION LOGIC: COMPLETE SYSTEM 
+
+1. THE CORE PHILOSOPHY Most career tools add up scores and output a category. We are doing something different. Instead of adding up points, we build a PROFILE — a combination of 7 signals — and match that profile to careers that genuinely require that exact combination. The output is 5 specific careers from the 270-career database.
+
+2. THE 7 DIMENSIONS WE MEASURE 
+
+
+DOMAIN: Which field of the world genuinely interests them (Tech, Science, People, Creative, Nature, Business, Justice, or Culture).
+
+
+WORK MODE: How they prefer to spend their working energy.
+
+
+THINKING STYLE: How they process problems and information.
+
+
+RISK APPETITE: How they relate to uncertainty and ambiguity.
+
+
+IMPACT TYPE: What kind of difference feels meaningful.
+
+
+ACTION MODE: How they respond when something needs to change.
+
+
+ENERGY ROLE: Their primary source of professional energy.
+
+3. THE MATCHING ENGINE RULES 
+
+
+Signal Clusters: The engine looks for "clusters" of signals. For example, a high score in 'Tech Domain' + 'Analytical Thinking' + 'Functional Impact' prioritizes Engineering/IT.
+
+
+The 270-Career Database: Every career is tagged with these 7 dimensions. The system calculates a similarity score between the student's 7-signal profile and the career's requirements.
+
+Selection Rules:
+
+
+Top 5 Matches: The system outputs the 5 specific careers with the highest similarity score.
+
+
+Personalized Explanation: For every suggested career, a unique text explanation is generated showing why it matches the student's profile.
+
+4. OUTPUTS & NEXT STEPS 
+
+
+Direction Clusters: 3-5 broad areas where the student's thinking style thrives.
+
+
+Reality Pages: The student reads the 'Real Picture' page for each suggested career — what the day actually looks like, including the hard parts.
+
+
+Career Trial Missions: The student steps inside 1-3 suggested careers (12 scenarios, 4 days each) to experience it before deciding.
+
+
+Decision Confidence Report: A report showing which career they performed best in and felt most engaged by.
+
+
+Parent Report: A separate report for parents showing the thinking profile and the evidence behind each suggestion.
